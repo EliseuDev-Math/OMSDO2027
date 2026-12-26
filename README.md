@@ -48,7 +48,14 @@ npm install      # instala jsdom para os testes
 npm test         # valida renderização, filtros e tabela de premiados
 ```
 
-## Publicação
+## Publicação (GitHub Pages)
 
-O deploy ocorre em `Settings > Pages` com `Source: GitHub Actions`. Ao fazer merge na
-branch `main`, o workflow `.github/workflows/pages.yml` publica o site.
+O deploy é feito pelo workflow `.github/workflows/pages.yml` (GitHub Actions).
+
+**Passo único (feito uma vez, pelo dono do repositório):**
+1. No repositório, abra **Settings → Pages → Build and deployment**.
+2. Em **Source**, selecione **GitHub Actions**.
+
+A partir daí, qualquer push para `main` (ou para a branch desta edição) dispara o
+deploy automaticamente. Para forçar um novo deploy após habilitar o Pages, basta
+reexecutar o último *workflow run* ou fazer um novo push.
