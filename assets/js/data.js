@@ -78,9 +78,9 @@ const PREMIACOES = [
     ano: 2025,
     niveis: {
       1: [
-        { nome: "José Antônio Cruz Neto", cidade: "Sem informação", estado: "ND", premio: "ouro", pontos: [7, 7, 7, 7, 12] },
-        { nome: "Nicollas Gabriel A. dos Santos", cidade: "São Luís", estado: "MA", premio: "ouro", pontos: [7, 7, 7, 7, 10] },
-        { nome: "Vitor Oliveira Filho", cidade: "Sem informação", estado: "ND", premio: "ouro", pontos: [5, 0, 0, 0, 0] },
+        { nome: "José Antônio Cruz Neto", cidade: "Sem informação", estado: "ND", premio: "Ouro", pontos: [7, 7, 7, 7, 12] },
+        { nome: "Nicollas Gabriel A. dos Santos", cidade: "São Luís", estado: "MA", premio: "Prata", pontos: [7, 7, 7, 7, 10] },
+        { nome: "Vitor Oliveira Filho", cidade: "Sem informação", estado: "ND", premio: "Bronze", pontos: [5, 0, 0, 0, 0] },
       ],
       2: [
          { nome: "Paulo Henrique Pinheiro Tavares", cidade: "Fortaleza", estado: "CE", premio: "Ouro", pontos: [7, 7, 7, 7, 12] },
