@@ -78,10 +78,15 @@ const PREMIACOES = [
     ano: 2025,
     niveis: {
       1: [
-        // { nome: "Nome do Aluno", cidade: "Cuiabá", estado: "MT", premio: "ouro", pontos: [7, 7, 7, 7, 7] },
+        { nome: "José Antônio Cruz Neto", cidade: "Sem informação", estado: "ND", premio: "ouro", pontos: [7, 7, 7, 7, 12] },
+        { nome: "Nicollas Gabriel A. dos Santos", cidade: "São Luís", estado: "MA", premio: "ouro", pontos: [7, 7, 7, 7, 10] },
+        { nome: "Vitor Oliveira Filho", cidade: "Sem informação", estado: "ND", premio: "ouro", pontos: [5, 0, 0, 0, 0] },
       ],
       2: [
-        // { nome: "Nome do Aluno", cidade: "Cuiabá", estado: "MT", premio: "ouro", pontos: [7, 7, 7, 7, 7] },
+         { nome: "Paulo Henrique Pinheiro Tavares", cidade: "Fortaleza", estado: "CE", premio: "Ouro", pontos: [7, 7, 7, 7, 12] },
+         { nome: "Maycon da Cruz Aires", cidade: "Sertãozinho", estado: "SP", premio: "Prata", pontos: [7, 7, 7, 7, 4] },
+         { nome: "Tales Rodrigues Nonato Lima", cidade: "Petrolina", estado: "PE", premio: "Bronze", pontos: [7, 7, 7, 3, 0] },
+      
       ],
       3: [
         // { nome: "Nome do Aluno", cidade: "Cuiabá", estado: "MT", premio: "ouro", pontos: [7, 7, 7, 7, 7] },
