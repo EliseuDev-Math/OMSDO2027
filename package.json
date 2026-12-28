@@ -1,0 +1,10 @@
+{
+  "name": "omsdo2027",
+  "version": "1.0.0",
+  "description": "Site oficial da OMSDO 2027 — Olimpíada de Matemática dos Soladores de Olimpíadas.",
+  "private": true,
+  "scripts": {
+    "build:regulamento": "python3 scripts/build_regulamento.py",
+    "test": "node scripts/test_render.js && node scripts/test_premiados.js"
+  }
+}

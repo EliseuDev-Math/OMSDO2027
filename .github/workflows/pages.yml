@@ -1,0 +1,51 @@
+# Workflow de deploy da OMSDO 2027 para o GitHub Pages.
+# O site é estático (HTML/CSS/JS) e fica na raiz do repositório.
+# Após o merge para a branch configurada abaixo, o GitHub Pages publica
+# automaticamente o conteúdo. Em "Settings > Pages" da o repositório,
+# selecione "Source: GitHub Actions".
+name: Deploy para GitHub Pages
+
+on:
+  push:
+    branches: [main, arena/2b8e2623-omsdo2027]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Permite apenas um deploy por vez e cancela execuções em andamento.
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar artefato do site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Pasta raiz do site estático.
+          path: "."
+
+      - name: Disparar deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy concluído
+        run: echo "Site publicado em ${{ steps.deployment.outputs.page_url }}"

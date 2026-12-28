@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OMSDO 2027 — Olimpíada de Matemática dos Soladores de Olimpíadas</title>
+  <meta name="description" content="Site oficial da OMSDO 2027 — Olimpíada de Matemática dos Soladores de Olimpíadas. Incentivo ao ensino de alto nível e preparação gratuita para a OBM (níveis 2 e 3)." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- ===================== CABEÇALHO / NAVEGAÇÃO ===================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" data-nav="inicio" aria-label="OMSDO 2027 - início">
+        <img src="assets/img/favicon.svg" alt="Logo OMSDO" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">OMSDO<span class="brand-year">2027</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active" data-nav="inicio">Início</a>
+        <a href="#informacoes" class="nav-link" data-nav="informacoes">Informações Gerais</a>
+        <a href="#preparar" class="nav-link" data-nav="preparar">Como se Preparar</a>
+        <a href="#quemsomos" class="nav-link" data-nav="quemsomos">Quem Somos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== INÍCIO ===================== -->
+    <section class="section section-hero" id="inicio" data-section="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">3ª Edição · 2027</span>
+          <h1>Olimpíada de Matemática dos <span class="gold">Soladores de Olimpíadas</span></h1>
+          <p class="hero-sub">
+            Uma olimpíada nacional, gratuita e sem fins lucrativos, feita por estudantes
+            para estudantes. Nosso propósito é <strong>incentivar o ensino de matemática
+            de alto nível em todo o país</strong> e servir como <strong>treinamento real</strong>
+            para quem se prepara para a prova da OBM nos níveis 2 e 3.
+          </p>
+          <div class="hero-actions">
+            <a href="#preparar" class="btn btn-primary" data-nav="preparar">Ver provas anteriores</a>
+            <a href="#informacoes" class="btn btn-ghost" data-nav="informacoes">Como participar</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><span class="stat-num">2</span><span class="stat-lbl">dias de prova</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-lbl">problemas / dia</span></div>
+            <div class="stat"><span class="stat-num">4h30</span><span class="stat-lbl">por dia</span></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-lbl">gratuita</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="math-card math-card-1">∑</div>
+          <div class="math-card math-card-2">∫</div>
+          <div class="math-card math-card-3">π</div>
+          <div class="math-card math-card-4">∀x</div>
+          <div class="math-card math-card-5">√</div>
+          <div class="math-card math-card-6">Δ</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-purpose" id="proposito" data-section="inicio">
+      <div class="container">
+        <h2 class="section-title">Qual é o nosso propósito?</h2>
+        <p class="section-lead">
+          A OMSDO nasceu para oferecer uma forma <strong>acessível</strong> de se preparar no
+          mais alto nível e competir <strong>gratuitamente</strong> em uma olimpíada de
+          dificuldade elevada. O formato da OMSDO é <strong>idêntico ao da OBM</strong>:
+        </p>
+        <div class="format-cards">
+          <article class="format-card">
+            <div class="format-icon">📅</div>
+            <h3>2 dias de prova</h3>
+            <p>Realizada em dois dias consecutivos, seguindo o padrão das olimpíadas nacionais.</p>
+          </article>
+          <article class="format-card">
+            <div class="format-icon">📝</div>
+            <h3>3 problemas por dia</h3>
+            <p>Seis problemas no total, exigindo demonstrações completas e rigorosas.</p>
+          </article>
+          <article class="format-card">
+            <div class="format-icon">⏱️</div>
+            <h3>4h30 por dia</h3>
+            <p>Tempo de prova de 4 horas e 30 minutos em cada um dos dois dias.</p>
+          </article>
+          <article class="format-card">
+            <div class="format-icon">🎯</div>
+            <h3>Treinamento para a OBM</h3>
+            <p>Pensada para os níveis 2 e 3 da OBM, com dificuldade equivalente à oficial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INFORMAÇÕES GERAIS ===================== -->
+    <section class="section" id="informacoes" data-section="informacoes" hidden>
+      <div class="container">
+        <h2 class="section-title">Informações Gerais</h2>
+        <p class="section-lead">Tudo o que você precisa saber para entender, participar e acompanhar a OMSDO 2027.</p>
+
+        <div class="subtabs" role="tablist" aria-label="Informações gerais">
+          <button class="subtab active" data-subtab="regulamento" role="tab" aria-selected="true">Regulamento</button>
+          <button class="subtab" data-subtab="participar" role="tab" aria-selected="false">Como Participar</button>
+          <button class="subtab" data-subtab="calendario" role="tab" aria-selected="false">Calendário</button>
+        </div>
+
+        <!-- Regulamento -->
+        <div class="subtab-panel" id="regulamento" role="tabpanel">
+          <div class="regulamento-toolbar">
+            <h3>Regulamento Oficial — OMSDO 2027</h3>
+            <a href="assets/pdfs/Regulamento_OMSDO_2027.pdf" class="btn btn-small" download>Baixar regulamento (PDF)</a>
+          </div>
+          <article class="regulamento" id="regulamentoConteudo">
+            <!-- Conteúdo do regulamento renderizado via JS (assets/js/regulamento.js) -->
+          </article>
+        </div>
+
+        <!-- Como Participar -->
+        <div class="subtab-panel" id="participar" role="tabpanel" hidden>
+          <div class="card">
+            <h3>Como participar da OMSDO 2027</h3>
+            <p>
+              A participação na OMSDO é <strong>gratuita</strong> e individual. As inscrições
+              são feitas exclusivamente através de um <strong>Google Forms</strong> oficial,
+              disponibilizado conforme o calendário da edição.
+            </p>
+            <ul class="check-list">
+              <li><strong>1.</strong> Aguarde a abertura das inscrições (10 de janeiro de 2027).</li>
+              <li><strong>2.</strong> Acesse o formulário oficial de inscrição nesta página.</li>
+              <li><strong>3.</strong> Preencha seus dados e confirme a inscrição gratuita.</li>
+              <li><strong>4.</strong> Realize a prova nos dias 19 e 20 de agosto de 2027.</li>
+            </ul>
+            <div class="participar-box">
+              <p class="participar-status">
+                <span class="dot dot-off"></span>
+                As inscrições <strong>ainda não estão disponíveis</strong>. O formulário será
+                anexado aqui assim que as inscrições abrirem (10/01/2027).
+              </p>
+              <!-- ============================================================
+                   EDITAR AQUI: quando o Google Forms de inscrição estiver
+                   disponível (a partir de 10/01/2027), troque o href="#"
+                   pelo link do formulário e remova as classes "disabled"
+                   e o atributo aria-disabled="true".
+                   ============================================================ -->
+              <a href="#" class="btn btn-primary disabled" aria-disabled="true" id="btnInscricao">
+                Inscrições abrem em 10/01/2027
+              </a>
+            </div>
+            <p class="note">
+              Observação: em 2027 a OMSDO ocorrerá nos <strong>níveis 2 e 3</strong>
+              (o nível 1 não terá prova nesta edição).
+            </p>
+          </div>
+        </div>
+
+        <!-- Calendário -->
+        <div class="subtab-panel" id="calendario" role="tabpanel" hidden>
+          <div class="card">
+            <h3>Calendário Oficial — OMSDO 2027</h3>
+            <p class="section-lead">Todos os horários no fuso de Brasília.</p>
+            <ol class="timeline" id="timelineCalendario">
+              <li class="timeline-item">
+                <div class="timeline-date">10/01 a 07/05</div>
+                <div class="timeline-body">
+                  <h4>Período de Inscrições</h4>
+                  <p>Inscrições gratuitas via Google Forms. Abertura em 10 de janeiro e encerramento em 7 de maio de 2027.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-date">19/08</div>
+                <div class="timeline-body">
+                  <h4>Prova — 1º Dia</h4>
+                  <p>Das <strong>13h às 18h</strong> (Brasília). 3 problemas, 4h30 de prova + tempo para envio das soluções.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-date">20/08</div>
+                <div class="timeline-body">
+                  <h4>Prova — 2º Dia</h4>
+                  <p>Das <strong>13h às 18h</strong> (Brasília). 3 problemas, 4h30 de prova + tempo para envio das soluções.</p>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-date">07/11</div>
+                <div class="timeline-body">
+                  <h4>Início do pedido de revisão das correções</h4>
+                  <p>Abertura do prazo para solicitar revisão das correções junto à banca.</p>
+                </div>
+              </li>
+              <li class="timeline-item timeline-final">
+                <div class="timeline-date">14/11 · 19h</div>
+                <div class="timeline-body">
+                  <h4>Resultado Final</h4>
+                  <p>Divulgação do resultado final às <strong>19h</strong> (Brasília), com certificados digitais.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO SE PREPARAR ===================== -->
+    <section class="section section-alt" id="preparar" data-section="preparar" hidden>
+      <div class="container">
+        <h2 class="section-title">Como se Preparar</h2>
+        <p class="section-lead">
+          Acesse as provas anteriores da OMSDO para treinar. Filtre por ano, nível e dia,
+          e baixe o PDF de cada prova.
+        </p>
+
+        <div class="filters" id="filtrosProvas">
+          <div class="filter-field">
+            <label for="fAno">Ano</label>
+            <select id="fAno"><option value="todos">Todos</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="fNivel">Nível</label>
+            <select id="fNivel"><option value="todos">Todos</option></select>
+          </div>
+          <div class="filter-field">
+            <label for="fDia">Dia</label>
+            <select id="fDia"><option value="todos">Todos</option></select>
+          </div>
+          <button class="btn btn-ghost btn-small" id="limparFiltros" type="button">Limpar filtros</button>
+        </div>
+
+        <p class="result-count" id="contadorProvas"></p>
+        <div class="provas-grid" id="gridProvas"></div>
+        <p class="note" id="notaPreparar">
+          Em 2025, a OMSDO teve <strong>dia único</strong> para todos os níveis. A partir de 2026,
+          os níveis 2 e 3 passaram a ter <strong>dois dias</strong> de prova. Em 2027 não haverá
+          prova do nível 1.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== QUEM SOMOS ===================== -->
+    <section class="section" id="quemsomos" data-section="quemsomos" hidden>
+      <div class="container">
+        <h2 class="section-title">Quem Somos</h2>
+
+        <div class="subtabs" role="tablist" aria-label="Quem somos">
+          <button class="subtab active" data-subtab="historia" role="tab" aria-selected="true">História</button>
+          <button class="subtab" data-subtab="premiados" role="tab" aria-selected="false">Premiados</button>
+        </div>
+
+        <!-- História -->
+        <div class="subtab-panel" id="historia" role="tabpanel">
+          <div class="card historia">
+            <h3>Nossa história</h3>
+            <p>
+              A OMSDO — Olimpíada de Matemática dos Soladores de Olimpíadas — surgiu como uma
+              <strong>iniciativa de estudantes para estudantes</strong>. Nascemos da vontade de
+              criar um espaço onde qualquer pessoa, independentemente de sua condição, possa
+              treinar para olimpíadas de matemática no mais alto nível.
+            </p>
+            <p>
+              Somos uma organização <strong>sem fins lucrativos</strong>. Acreditamos que a
+              preparação de excelência não deve ter barreiras financeiras: por isso, a OMSDO é
+              uma forma <strong>acessível</strong> de se preparar e de competir
+              <strong>gratuitamente</strong> em uma olimpíada de <strong>nível de dificuldade
+              elevada</strong>, espelhada no formato da OBM.
+            </p>
+            <p>
+              Cada edição é construída por quem vive a matemática olímpica na prática — "soladores
+              de olimpíadas" que entendem os desafios de quem está do outro lado da folha de prova.
+            </p>
+          </div>
+        </div>
+
+        <!-- Premiados -->
+        <div class="subtab-panel" id="premiados" role="tabpanel" hidden>
+          <div class="card">
+            <h3>Premiados em edições anteriores</h3>
+            <p class="section-lead">
+              Relação ordenada pela pontuação geral. A partir de 2026, apresentamos a pontuação
+              em cada problema; em 2025, constava apenas a pontuação total.
+            </p>
+
+            <div class="filters">
+              <div class="filter-field">
+                <label for="pAno">Edição</label>
+                <select id="pAno"></select>
+              </div>
+              <div class="filter-field">
+                <label for="pNivel">Nível</label>
+                <select id="pNivel">
+                  <option value="1">Nível 1</option>
+                  <option value="2" selected>Nível 2</option>
+                  <option value="3">Nível 3</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="areaPremiados"></div>
+            <p class="note">
+              Administradores: os dados dos premiados são editados em
+              <code>assets/js/data.js</code> (objeto <code>PREMIACOES</code>). Veja os comentários
+              no arquivo para adicionar alunos, cidades, estados e pontuações.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-text footer-brand">OMSDO<span class="brand-year">2027</span></span>
+        <p class="footer-tag">Olimpíada de Matemática dos Soladores de Olimpíadas</p>
+      </div>
+      <p class="footer-copy">Iniciativa estudantil · Sem fins lucrativos · Mato Grosso, Brasil</p>
+    </div>
+  </footer>
+
+  <!-- Scripts (ordem importa: dados antes da lógica) -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/regulamento.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
